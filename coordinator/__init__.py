@@ -1,0 +1,3 @@
+"""
+AgroCrab Coordinator package.
+"""
